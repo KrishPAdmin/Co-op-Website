@@ -18,3 +18,7 @@ Check mobile and desktop widths, navigation, keyboard focus, social links and th
 ## Domain check
 
 The custom domain is [co-op.krishadmin.com](https://co-op.krishadmin.com/). On December 21, 2026, the repository CNAME and GitHub Pages domain matched. Pages served the root of `main`. DNS resolved, HTTP redirected to HTTPS, and the HTTPS page returned the expected site. Recheck after release.
+
+## Shared layout
+
+The six sites use 80% of the viewport for desktop content panels and footers. At 1024 CSS pixels and below they use 92%. Adjust `--content-width` in `css/base.css` consistently across sites. The desktop header highlights the current site and the compact header shows its name beneath Krish Patel.
