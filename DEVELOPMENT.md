@@ -5,7 +5,7 @@ Work on `development` and review the temporary VM preview with Krish before merg
 ## Site structure
 
 - `index.html` contains the page content, desktop links, mobile menu, social sidebar and footer. The scrollbar picker uses the section links in the mobile menu.
-- `css/base.css` and `css/navigation.css` follow the portfolio’s Manrope typography, neon green accents, geometric background and LimeK watermark. Keep the common styles and links aligned across the five companion sites.
+- `css/base.css` and `css/navigation.css` follow the portfolio’s Chakra Petch headings and Space Grotesk body text, neon green accents, geometric background and LimeK watermark. Keep the common styles and links aligned across the five companion sites.
 - Page styles live in `css/coop.css`. Navigation and scroll behavior live in `js/navigation.js`.
 - The site runs independently on GitHub Pages. No build step is required. Serve over HTTP for JavaScript modules.
 
@@ -22,3 +22,9 @@ The custom domain is [co-op.krishadmin.com](https://co-op.krishadmin.com/). On D
 ## Shared layout
 
 The six sites use 80% of the viewport for desktop content panels and footers. At 1024 CSS pixels and below they use 92%. Adjust `--content-width` in `css/base.css` consistently across sites. The desktop header highlights the current site and the compact header shows its name beneath Krish Patel.
+
+## Visual trial
+
+Chakra Petch Bold (Fontsource 5.3.1) is used for headings, navigation and buttons. Space Grotesk Variable (Fontsource 5.3.1) is used for body text. The background retains the geometric texture and LimeK watermark. Circuit pulses respect reduced motion and can be paused in the footer.
+
+Wait for Krish to approve the rendered changes before capturing any landing pages. The planned captures use a 2560 × 1440 browser viewport at 1× scale. Refresh the linked site previews in the main portfolio and Server Uses only after that review.
