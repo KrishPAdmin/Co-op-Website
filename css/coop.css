@@ -6,11 +6,44 @@ main p { margin: 1.6rem 0 }
 #about h2 { margin-bottom: 2.4rem }
 #about h3 { font-size: 2.5rem; color: var(--accent) }
 #about article { margin-top: 2rem }
-#about p { max-width: 90ch; line-height: 1.8 }
+#about p { line-height: 1.8 }
+#about p:last-child { margin-bottom: 0 }
 @media (max-width: 42em) {
   .feature { grid-template-columns: 1fr; gap: 2rem }
   .feature img { grid-row: 1; width: 10rem }
 }
 @media (max-width: 36em) {
   .feature .actions a { width: 100%; text-align: center }
+}
+
+#interviews h3 { color: var(--accent); font-size: 2.5rem }
+#interviews > .glass-panel, .guide-questions { margin-top: 2rem }
+#interviews p:last-child { margin-bottom: 0 }
+.interview-stories { display: grid; gap: 2.4rem }
+.interview-stories article + article { border-top: 1px solid #ffffff30; padding-top: 2.4rem }
+@media (min-width: 80em) {
+  .interview-stories { grid-template-columns: repeat(3, minmax(0, 1fr)) }
+  .interview-stories article + article { border-top: 0; border-left: 1px solid #ffffff30; padding: 0 0 0 2.4rem }
+}
+.guide-questions details + details { border-top: 1px solid #ffffff30 }
+.guide-questions summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  cursor: pointer;
+  padding: 1.6rem 0;
+  font-weight: 700;
+  list-style: none;
+}
+.guide-questions summary::-webkit-details-marker { display: none }
+.guide-questions summary::after { content: "+"; font-size: 2.4rem; line-height: 1; color: var(--accent) }
+.guide-questions details[open] summary::after { content: "−" }
+.guide-questions details[open] summary { color: var(--accent) }
+.guide-questions p { margin: 0 0 2rem }
+.guide-questions blockquote {
+  padding: 1.4rem 2rem;
+  margin: 0 0 2rem;
+  border-left: .3rem solid var(--accent);
+  background: #ffffff08;
 }
