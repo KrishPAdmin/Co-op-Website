@@ -1,0 +1,16 @@
+.feature { display: grid; align-items: center; grid-template-columns: 1fr auto; gap: 4rem }
+.feature img { border-radius: 50%; border: 2px solid var(--accent); padding: .6rem; width: clamp(14rem, 18vw, 23rem); height: auto }
+main p { margin: 1.6rem 0 }
+#resources article { display: flex; flex-direction: column; align-items: start }
+#resources a { margin-top: auto }
+#about h2 { margin-bottom: 2.4rem }
+#about h3 { font-size: 2.5rem; color: var(--accent) }
+#about article { margin-top: 2rem }
+#about p { max-width: 90ch; line-height: 1.8 }
+@media (max-width: 42em) {
+  .feature { grid-template-columns: 1fr; gap: 2rem }
+  .feature img { grid-row: 1; width: 10rem }
+}
+@media (max-width: 36em) {
+  .feature .actions a { width: 100%; text-align: center }
+}
